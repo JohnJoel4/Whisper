@@ -1,0 +1,7 @@
+torch
+transformers>=4.44,<5
+accelerate
+datasets
+soundfile
+librosa
+gradio>=4.44,<6
