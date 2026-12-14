@@ -1,6 +1,6 @@
 # Whisper
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Whisper/blob/main/notebooks/experiment.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Whisper/blob/main/notebooks/Whisper_Experiment.ipynb)
 
 ## Overview
 
@@ -9,7 +9,7 @@ Transcribes speech audio to text. The notebook uses a small pretrained Whisper c
 - **Task:** Speech recognition
 - **Pretrained checkpoint:** `openai/whisper-tiny via Transformers`
 - **Training:** This project uses existing pretrained weights for inference. It does not train or fine-tune the model.
-- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/Whisper/blob/main/notebooks/experiment.ipynb)
+- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/Whisper/blob/main/notebooks/Whisper_Experiment.ipynb)
 
 ## Run the experiment
 
